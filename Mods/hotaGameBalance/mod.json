@@ -24,7 +24,7 @@
 	"author": "Neutral Heroes contributors",
 	"english": {
 		"translations": [
-			"translations/english.json"
+			"translations/balanceEnglish.json"
 		]
 	},
 	"changelog": {
