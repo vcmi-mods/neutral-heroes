@@ -1,80 +1,72 @@
 {
-	"oshmar" : {
-		"army" : [
+	"oshmar": {
+		"army": [
 			{
-				"creature" : "troll",
-				"max" : 4,
-				"min" : 2
+				"creature": "troll",
+				"max": 4,
+				"min": 2
 			},
 			{
-				"creature" : "gnoll",
-				"max" : 16,
-				"min" : 8
+				"creature": "gnoll",
+				"max": 16,
+				"min": 8
 			},
 			{
-				"creature" : "gnoll",
-				"max" : 12,
-				"min" : 6
+				"creature": "gnoll",
+				"max": 12,
+				"min": 6
 			}
 		],
-		"class" : "drifterM",
-		"images" : {
-			"large" : "heroes/oshmar/portraitLarge.png",
-			"small" : "heroes/oshmar/portraitSmall.png",
-			"specialtyLarge" : "heroes/oshmar/specialtyLarge.png",
-			"specialtySmall" : "heroes/oshmar/specialtySmall.png"
+		"class": "drifterM",
+		"images": {
+			"large": "heroes/oshmar/portraitLarge.png",
+			"small": "heroes/oshmar/portraitSmall.png",
+			"specialtyLarge": "heroes/oshmar/specialtyLarge.png",
+			"specialtySmall": "heroes/oshmar/specialtySmall.png"
 		},
-		"skills" : [
+		"skills": [
 			{
-				"level" : "basic",
-				"skill" : "firstAid"
+				"level": "basic",
+				"skill": "firstAid"
 			},
 			{
-				"level" : "advanced",
-				"skill" : "mysticism"
+				"level": "advanced",
+				"skill": "mysticism"
 			}
 		],
-		"specialty" : {
-			"bonuses" : {
-				"CREATURE_DAMAGE" : {
-					"limiters" : [
+		"specialty": {
+			"bonuses": {
+				"CREATURE_DAMAGE": {
+					"limiters": [
 						{
-							"type" : "CREATURE_TYPE_LIMITER",
-							"creature" : "troll",
-							"includeUpgrades" : false
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "troll",
+							"includeUpgrades": false
 						}
 					],
-					"updater" : {
-						"type" : "GROWS_WITH_LEVEL",
-						"valPer20" : 3,
-						"stepSize" : 1
+					"updater": {
+						"type": "GROWS_WITH_LEVEL",
+						"valPer20": 3,
+						"stepSize": 1
 					},
-					"subtype" : "creatureDamageMax",
-					"type" : "CREATURE_DAMAGE"
-				},
-				"cure" : {
-					"addInfo" : [
-						5,
-						4,
-						3,
-						2,
-						1,
-						0,
-						0
-					],
-					"subtype" : "cure",
-					"type" : "SPECIAL_PECULIAR_ENCHANT"
+					"subtype": "creatureDamageMax",
+					"type": "CREATURE_DAMAGE"
 				}
+			},
+			"spellScalingPercentage": "cure",
+			"spellScalingVal": 3
+		},
+		"texts": {
+			"biography": "Oshmar is one of the strongest, most powerful trolls in the land, and an inspiration to his fellow kin. Most other races would also agree he is one of the ugliest trolls, a fact he takes with great pride.",
+			"name": "Oshmar",
+			"specialty": {
+				"description": "{Trolls}\r\n\r\nTrolls gain 3 maximum Damage per 20 hero levels (rounded up). Cure restores 3% more Health for each completed group of N hero levels, where N is the target creature level (at least 1).",
+				"name": "Trolls/Cure",
+				"tooltip": "Bonus: Trolls, cure"
 			}
 		},
-		"texts" : {
-			"biography" : "Oshmar is one of the strongest, most powerful trolls in the land, and an inspiration to his fellow kin. Most other races would also agree he is one of the ugliest trolls, a fact he takes with great pride.",
-			"name" : "Oshmar",
-			"specialty" : {
-				"description" : "{Trolls}\r\n\r\nIncreases maximum damage of any Trolls by 5% for every 5 levels. Beside hero can cast Cure with increased effect.",
-				"name" : "Trolls/Cure",
-				"tooltip" : "Bonus: Trolls, cure"
-			}
-		}
+		"spellbook": [
+			"cure"
+		]
 	}
 }

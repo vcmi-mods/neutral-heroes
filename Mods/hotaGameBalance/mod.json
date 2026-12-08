@@ -1,0 +1,41 @@
+{
+	"name": "HotA Hero Balance",
+	"description": "Applies HotA creature and Cure specialty scaling to eligible Drifters.",
+	"modType": "Compatibility",
+	"version": "1.2",
+	"keepDisabled": false,
+	"depends": [
+		"hota.gameBalance.heroes"
+	],
+	"compatibility": {
+		"min": "1.8.0"
+	},
+	"heroes": [
+		"config/heroes.json"
+	],
+	"polish": {
+		"name": "Balans bohaterów HotA",
+		"description": "Dostosowuje specjalizacje odpowiednich Wędrowców do balansu HotA.",
+		"translations": [
+			"translations/polish.json",
+			"translations/wikiPolish.json"
+		]
+	},
+	"author": "Neutral Heroes contributors",
+	"english": {
+		"translations": [
+			"translations/balanceEnglish.json"
+		]
+	},
+	"changelog": {
+		"1.1": [
+			"Clarified completed level steps and damage rounding in English and Polish."
+		],
+		"1.2": [
+			"Added English/Polish glossary entry for active HotA specialty scaling."
+		]
+	},
+	"translations": [
+		"translations/wikiEnglish.json"
+	]
+}

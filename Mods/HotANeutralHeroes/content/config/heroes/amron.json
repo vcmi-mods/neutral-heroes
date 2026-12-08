@@ -1,82 +1,83 @@
 {
-	"amron" : {
-		"class" : "drifterM",
-		"images" : {
-			"large" : "heroes/amron/portraitLarge.png",
-			"small" : "heroes/amron/portraitSmall.png",
-			"specialtyLarge" : "heroes/amron/specialtyLarge.png",
-			"specialtySmall" : "heroes/amron/specialtySmall.png"
+	"amron": {
+		"class": "drifterM",
+		"images": {
+			"large": "heroes/amron/portraitLarge.png",
+			"small": "heroes/amron/portraitSmall.png",
+			"specialtyLarge": "heroes/amron/specialtyLarge.png",
+			"specialtySmall": "heroes/amron/specialtySmall.png"
 		},
-		"army" : [
+		"army": [
 			{
-				"creature" : "steelGolem",
-				"min" : 2,
-				"max" : 3
+				"creature": "steelGolem",
+				"min": 2,
+				"max": 3
 			},
 			{
-				"creature" : "steelGolem",
-				"min" : 2,
-				"max" : 3
+				"creature": "steelGolem",
+				"min": 2,
+				"max": 3
 			},
 			{
-				"creature" : "steelGolem",
-				"min" : 2,
-				"max" : 3
+				"creature": "steelGolem",
+				"min": 2,
+				"max": 3
 			}
 		],
-		"skills" : [
+		"skills": [
 			{
-				"skill" : "interference",
-				"level" : "basic"
+				"skill": "interference",
+				"level": "basic"
 			},
 			{
-				"skill" : "armorer",
-				"level" : "basic"
+				"skill": "armorer",
+				"level": "basic"
 			},
 			{
-				"skill" : "diplomacy",
-				"level" : "basic"
+				"skill": "diplomacy",
+				"level": "basic"
 			}
 		],
-		"specialty" : {
-			"bonuses" : {
-				"ironGolemtoSteelGolem" : {
-					"type" : "SPECIAL_UPGRADE",
-					"addInfo" : "steelGolem",
-					"limiters" : [
+		"specialty": {
+			"bonuses": {
+				"ironGolemtoSteelGolem": {
+					"type": "SPECIAL_UPGRADE",
+					"addInfo": "steelGolem",
+					"limiters": [
 						{
-							"type" : "CREATURE_TYPE_LIMITER",
-							"creature" : "ironGolem",
-							"includeUpgrades" : false
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "core:stoneGolem",
+							"includeUpgrades": false
 						}
 					]
 				},
-				"magicResistance" : {
-					"type" : "SPELL_DAMAGE_REDUCTION",
-					"subtype" : "any",
-					"val" : 100,
-					"limiters" : [
+				"magicResistance": {
+					"type": "SPELL_DAMAGE_REDUCTION",
+					"subtype": "any",
+					"val": 100,
+					"limiters": [
 						{
-							"type" : "CREATURE_TYPE_LIMITER",
-							"creature" : "steelGolem",
-							"includeUpgrades" : false
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "steelGolem",
+							"includeUpgrades": false
 						}
-					]
+					],
+					"valueType": "AT_LEAST"
 				},
-				"ore" : {
-					"type" : "GENERATE_RESOURCE",
-					"subtype" : "ore",
-					"val" : 2
+				"ore": {
+					"type": "GENERATE_RESOURCE",
+					"subtype": "ore",
+					"val": 2
 				}
 			}
 		},
-		"texts" : {
-			"name" : "Amron",
-			"biography" : "Usually, Steel Golems live alone in experimental shops. Amron often visits these places, if only to oil them. This makes Steel Golems under his command are even more dangerous.",
-			"specialty" : {
-				"name" : "Steel Golems/Ore",
-				"description" : "{Steel Golems}\r\n\r\nCan upgrade Iron Golems into Steel Golems. All Stell Golems in Amron army, have 100% spell damage reduction. Besides, Amron generates daily 2 ore.",
-				"tooltip" : "Bonus: Steel Golems, ore"
+		"texts": {
+			"name": "Amron",
+			"biography": "Usually, Steel Golems live alone in experimental shops. Amron often visits these places, if only to oil them. This makes Steel Golems under his command are even more dangerous.",
+			"specialty": {
+				"name": "Steel Golems/Ore",
+				"description": "{Steel Golems}\r\n\r\nCan upgrade Iron Golems into Steel Golems. Steel Golems in Amron’s army have 100% reduction of magical spell damage. Generates 2 ore daily.",
+				"tooltip": "Bonus: Steel Golems, ore"
 			}
 		}
 	}

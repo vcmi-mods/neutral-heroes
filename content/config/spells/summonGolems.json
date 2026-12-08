@@ -1,91 +1,93 @@
 {
-	"summonIronGolem" : {
-		"type" : "ability",
-		"targetType" : "CREATURE",
-		"name" : "Summon Iron Golems",
-		"school" : {},
-		"level" : 2,
-		"power" : 50,
-		"defaultGainChance" : 0,
-		"gainChance" : {},
-		"animation" : {},
-		"sounds" : {
-			"cast" : "RESURECT"
+	"summonIronGolem": {
+		"type": "ability",
+		"targetType": "CREATURE",
+		"name": "Summon Iron Golems",
+		"school": {},
+		"level": 2,
+		"power": 50,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"animation": {},
+		"sounds": {
+			"cast": "RESURECT"
 		},
-		"levels" : {
-			"base" : {
-				"description" : "",
-				//				"aiValue" : 0,
-				"power" : 40,
-				"cost" : 1,
-				"range" : "0",
-				"battleEffects" : {
-					"ironGolemSummon" : {
-						"id" : "ironGolem",
-						"permanent" : true,
-						"summonByHealth" : false,
-						"type" : "core:summon"
+		"levels": {
+			"base": {
+				"description": "Raises golems from a fallen allied stack, limited by its original size and health.",
+				"power": 40,
+				"cost": 1,
+				"range": "0",
+				"battleEffects": {
+					"ironGolemSummon": {
+						"id": "core:stoneGolem",
+						"permanent": true,
+						"type": "core:demonSummon"
 					}
+				},
+				"targetModifier": {
+					"smart": true
 				}
 			},
-			"none" : {},
-			"basic" : {},
-			"advanced" : {},
-			"expert" : {}
+			"none": {},
+			"basic": {},
+			"advanced": {},
+			"expert": {}
 		},
-		"flags" : {
-			"rising" : true,
-			"positive" : true
+		"flags": {
+			"rising": true,
+			"positive": true
 		},
-		"targetCondition" : {
-			"noneOf" : {
-				"bonus.SIEGE_WEAPON" : "absolute",
-				"bonus.UNDEAD" : "absolute"
+		"targetCondition": {
+			"noneOf": {
+				"bonus.SIEGE_WEAPON": "absolute",
+				"bonus.UNDEAD": "absolute"
 			}
 		}
 	},
-	"summonStoneGolem" : {
-		"type" : "ability",
-		"targetType" : "CREATURE",
-		"name" : "Summon Stone Golems",
-		"school" : {},
-		"level" : 2,
-		"power" : 50,
-		"defaultGainChance" : 0,
-		"gainChance" : {},
-		"animation" : {},
-		"sounds" : {
-			"cast" : "RESURECT"
+	"summonStoneGolem": {
+		"type": "ability",
+		"targetType": "CREATURE",
+		"name": "Summon Stone Golems",
+		"school": {},
+		"level": 2,
+		"power": 50,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"animation": {},
+		"sounds": {
+			"cast": "RESURECT"
 		},
-		"levels" : {
-			"base" : {
-				"description" : "",
-				//				"aiValue" : 0,
-				"power" : 40,
-				"cost" : 1,
-				"range" : "0",
-				"battleEffects" : {
-					"stoneGolemSummon" : {
-						"id" : "stoneGolem",
-						"permanent" : true,
-						"summonByHealth" : false,
-						"type" : "core:summon"
+		"levels": {
+			"base": {
+				"description": "Raises golems from a fallen allied stack, limited by its original size and health.",
+				"power": 40,
+				"cost": 1,
+				"range": "0",
+				"battleEffects": {
+					"stoneGolemSummon": {
+						"id": "core:ironGolem",
+						"permanent": true,
+						"type": "core:demonSummon"
 					}
+				},
+				"targetModifier": {
+					"smart": true
 				}
 			},
-			"none" : {},
-			"basic" : {},
-			"advanced" : {},
-			"expert" : {}
+			"none": {},
+			"basic": {},
+			"advanced": {},
+			"expert": {}
 		},
-		"flags" : {
-			"rising" : true,
-			"positive" : true
+		"flags": {
+			"rising": true,
+			"positive": true
 		},
-		"targetCondition" : {
-			"noneOf" : {
-				"bonus.SIEGE_WEAPON" : "absolute",
-				"bonus.UNDEAD" : "absolute"
+		"targetCondition": {
+			"noneOf": {
+				"bonus.SIEGE_WEAPON": "absolute",
+				"bonus.UNDEAD": "absolute"
 			}
 		}
 	}

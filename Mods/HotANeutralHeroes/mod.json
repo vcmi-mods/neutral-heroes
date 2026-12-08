@@ -1,22 +1,48 @@
 {
-	"name" : "HotA Neutral Heroes",
-	"description" : "HotA Neutral Heroes",
-	"modType" : "Compatibility",
-	"author" : "",
-	"contact" : "",
-	"licenseName" : "",
-	"licenseURL" : "",
-	"version" : "1.2",
-	"keepDisabled" : false,
-	"depends" : [
+	"name": "HotA Neutral Heroes",
+	"description": "HotA Neutral Heroes",
+	"modType": "Compatibility",
+	"author": "",
+	"contact": "",
+	"licenseName": "",
+	"licenseURL": "",
+	"version": "1.7",
+	"keepDisabled": false,
+	"depends": [
 		"hota.cove",
 		"hota.neutralcreatures",
 		"hota.interference"
 	],
-	"heroes" : [
+	"heroes": [
 		"config/heroes/azirus",
 		"config/heroes/oukranos",
 		"config/heroes/godfrey",
 		"config/heroes/amron"
-	]
+	],
+	"changelog": {
+		"1.3": [
+			"Corrected specialty bonuses and descriptions."
+		],
+		"1.4": [
+			"Fixed Amron’s Iron Golem upgrade target.",
+			"Oukranos starts with Hypnotize; clarified specialty text."
+		],
+		"1.5": [
+			"Simplified Oukranos starting spell identifier."
+		],
+		"1.6": [
+			"Clarified Azirus specialty scaling and Godfrey rebirth and weekly crystal generation."
+		],
+		"1.7": [
+			"Added English/Polish glossary entry for HotA battle specialties."
+		]
+	},
+	"translations": [
+		"translations/wikiEnglish.json"
+	],
+	"polish": {
+		"translations": [
+			"translations/wikiPolish.json"
+		]
+	}
 }

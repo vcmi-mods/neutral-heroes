@@ -1,0 +1,4 @@
+{
+	"neutral-heroes.wiki.hota-balance.name": "Neutral Heroes: HotA hero balance",
+	"neutral-heroes.wiki.hota-balance.description": "## Active compatibility rules\n\nThis entry appears only when the HotA hero balance compatibility submod is enabled.\n\n- [Melfis](wiki:hero/neutral-heroes:melfis): Rogues gain 20% of base Attack and Defence per two completed hero levels instead of 5%, with stat bonuses rounded up.\n- [Oshmar](wiki:hero/neutral-heroes:oshmar): Cure heals 10% more per completed group of (8 − N) hero levels, where N is target creature level clamped to 1–7. This replaces the classic 3% per N levels formula.\n\nTheir other specialty components and starting armies do not change. Other Drifter specialties retain their custom scaling."
+}

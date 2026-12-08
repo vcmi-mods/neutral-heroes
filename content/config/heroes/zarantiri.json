@@ -1,60 +1,59 @@
 {
-	"zarantiri" : {
-		"army" : [
+	"zarantiri": {
+		"army": [
 			{
-				"creature" : "mummy",
-				"max" : 8,
-				"min" : 4
+				"creature": "mummy",
+				"max": 8,
+				"min": 4
 			},
 			{
-				"creature" : "mummy",
-				"max" : 6,
-				"min" : 4
+				"creature": "mummy",
+				"max": 6,
+				"min": 4
 			},
 			{
-				"creature" : "walkingDead",
-				"max" : 12,
-				"min" : 6
+				"creature": "walkingDead",
+				"max": 12,
+				"min": 6
 			}
 		],
-		"class" : "drifterF",
-		"images" : {
-			"large" : "heroes/zarantiri/portraitLarge.png",
-			"small" : "heroes/zarantiri/portraitSmall.png",
-			"specialtyLarge" : "heroes/zarantiri/specialtyLarge.png",
-			"specialtySmall" : "heroes/zarantiri/specialtySmall.png"
+		"class": "drifterF",
+		"images": {
+			"large": "heroes/zarantiri/portraitLarge.png",
+			"small": "heroes/zarantiri/portraitSmall.png",
+			"specialtyLarge": "heroes/zarantiri/specialtyLarge.png",
+			"specialtySmall": "heroes/zarantiri/specialtySmall.png"
 		},
-		"skills" : [
+		"skills": [
 			{
-				"level" : "advanced",
-				"skill" : "necromancy"
+				"level": "advanced",
+				"skill": "necromancy"
 			},
 			{
-				"level" : "advanced",
-				"skill" : "scouting"
+				"level": "advanced",
+				"skill": "scouting"
 			}
 		],
-
-		"specialty" : {
-			"bonuses" : {
-				"CREATURE_DAMAGE" : {
-					"limiters" : [
+		"specialty": {
+			"bonuses": {
+				"CREATURE_DAMAGE": {
+					"limiters": [
 						{
-							"type" : "CREATURE_TYPE_LIMITER",
-							"creature" : "mummy",
-							"includeUpgrades" : false
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "mummy",
+							"includeUpgrades": false
 						}
 					],
-					"updater" : {
-						"type" : "GROWS_WITH_LEVEL",
-						"valPer20" : 3,
-						"stepSize" : 1
+					"updater": {
+						"type": "GROWS_WITH_LEVEL",
+						"valPer20": 3,
+						"stepSize": 1
 					},
-					"subtype" : "creatureDamageMax",
-					"type" : "CREATURE_DAMAGE"
+					"subtype": "creatureDamageMax",
+					"type": "CREATURE_DAMAGE"
 				},
-				"curse" : {
-					"addInfo" : [
+				"curse": {
+					"addInfo": [
 						5,
 						4,
 						3,
@@ -63,21 +62,23 @@
 						0,
 						0
 					],
-					"subtype" : "curse",
-					"type" : "SPECIAL_PECULIAR_ENCHANT"
+					"subtype": "curse",
+					"type": "SPECIAL_PECULIAR_ENCHANT"
 				}
 			}
 		},
-
-		"female" : true,
-		"texts" : {
-			"biography" : "Zarantiri is a powerful mummy, who is said to have been chosen by the gods themselves to wreak havoc and be an agent of chaos. Zarantiri seems to have been blessed with the ability to strengthen other mummies in her command, and to curse her enemies with powerful curses.",
-			"name" : "Zarantiri",
-			"specialty" : {
-				"description" : "{Mummies}\r\n\r\nIncreases maximum damage of any Mummies by 5% for every 3 levels. Beside hero can cast Curse with increased effect.",
-				"name" : "Mummies/Curse",
-				"tooltip" : "Bonus: Mummies, Curse"
+		"female": true,
+		"texts": {
+			"biography": "Zarantiri is a powerful mummy, who is said to have been chosen by the gods themselves to wreak havoc and be an agent of chaos. Zarantiri seems to have been blessed with the ability to strengthen other mummies in her command, and to curse her enemies with powerful curses.",
+			"name": "Zarantiri",
+			"specialty": {
+				"description": "{Mummies}\r\n\r\nMummies gain +3 maximum Damage per 20 hero levels, rounded up. Curse reduces the target’s minimum damage by an additional 5/4/3/2/1/0/0 points for creature levels 1–7 (damage cannot fall below 1).",
+				"name": "Mummies/Curse",
+				"tooltip": "Bonus: Mummies, Curse"
 			}
-		}
+		},
+		"spellbook": [
+			"curse"
+		]
 	}
 }

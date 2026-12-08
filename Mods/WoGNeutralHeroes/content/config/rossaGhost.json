@@ -1,0 +1,11 @@
+{
+	"wake-of-gods.creatures:ghost": {
+		"abilities": {
+			"neutralHeroesRossaGhostPresent": {
+				"type": "ROSSA_GHOST_PRESENT",
+				"val": 1,
+				"propagator": "HERO"
+			}
+		}
+	}
+}
