@@ -1,79 +1,79 @@
 {
-	"hegnaar": {
-		"class": "drifterM",
-		"images": {
-			"large": "heroes/hegnaar/portraitLarge.png",
-			"small": "heroes/hegnaar/portraitSmall.png",
-			"specialtyLarge": "heroes/hegnaar/specialtyLarge.png",
-			"specialtySmall": "heroes/hegnaar/specialtySmall.png"
+	"hegnaar" : {
+		"class" : "drifterM",
+		"images" : {
+			"large" : "heroes/hegnaar/portraitLarge.png",
+			"small" : "heroes/hegnaar/portraitSmall.png",
+			"specialtyLarge" : "heroes/hegnaar/specialtyLarge.png",
+			"specialtySmall" : "heroes/hegnaar/specialtySmall.png"
 		},
-		"army": [
+		"army" : [
 			{
-				"creature": "hellSteed",
-				"min": 2,
-				"max": 4
+				"creature" : "hellSteed",
+				"min" : 2,
+				"max" : 4
 			},
 			{
-				"creature": "nightmare",
-				"min": 1,
-				"max": 2
+				"creature" : "nightmare",
+				"min" : 1,
+				"max" : 2
 			}
 		],
-		"skills": [
+		"skills" : [
 			{
-				"skill": "fireMagic",
-				"level": "basic"
+				"skill" : "fireMagic",
+				"level" : "basic"
 			},
 			{
-				"skill": "diplomacy",
-				"level": "basic"
+				"skill" : "diplomacy",
+				"level" : "basic"
 			},
 			{
-				"skill": "resistance",
-				"level": "basic"
+				"skill" : "resistance",
+				"level" : "basic"
 			}
 		],
-		"specialty": {
-			"bonuses": {
-				"STACK_HEALTH": {
-					"type": "STACK_HEALTH",
-					"val": 10,
-					"limiters": [
+		"specialty" : {
+			"bonuses" : {
+				"STACK_HEALTH" : {
+					"type" : "STACK_HEALTH",
+					"val" : 10,
+					"limiters" : [
 						{
-							"type": "CREATURE_TYPE_LIMITER",
-							"creature": "hellSteed",
-							"includeUpgrades": false
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "hellSteed",
+							"includeUpgrades" : false
 						}
 					],
-					"updater": {
-						"type": "TIMES_HERO_LEVEL",
-						"stepSize": 6
+					"updater" : {
+						"type" : "TIMES_HERO_LEVEL",
+						"stepSize" : 6
 					}
 				},
-				"TWO_HEX_ATTACK_BREATH": {
-					"type": "TWO_HEX_ATTACK_BREATH",
-					"limiters": [
+				"TWO_HEX_ATTACK_BREATH" : {
+					"type" : "TWO_HEX_ATTACK_BREATH",
+					"limiters" : [
 						{
-							"type": "CREATURE_TYPE_LIMITER",
-							"creature": "hellSteed",
-							"includeUpgrades": false
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "hellSteed",
+							"includeUpgrades" : false
 						}
 					]
 				},
-				"fireWall": {
-					"type": "SPECIFIC_SPELL_DAMAGE",
-					"subtype": "core:fireWallTrigger",
-					"val": 20
+				"fireWall" : {
+					"type" : "SPECIFIC_SPELL_DAMAGE",
+					"subtype" : "core:fireWallTrigger",
+					"val" : 20
 				}
 			}
 		},
-		"texts": {
-			"name": "Hegnaar",
-			"biography": "So in tune with Hell Steeds is Hegnaar, it is believed he was once a Hell Steed himself in a past life. He is said to have a raging and firey spirit that is so hot and strong he must release his anger in roars of firey rage.",
-			"specialty": {
-				"name": "Hell Steeds/Fire Wall",
-				"description": "{Hell Steeds}\r\n\r\nHell Steeds gain 10 Health for every six completed hero levels and a two-hex breath attack. Fire Walls on Hegnaar’s side deal 20% more damage, including those created by Hell Steeds.",
-				"tooltip": "Hell Steeds, Fire Wall"
+		"texts" : {
+			"name" : "Hegnaar",
+			"biography" : "So in tune with Hell Steeds is Hegnaar, it is believed he was once a Hell Steed himself in a past life. He is said to have a raging and firey spirit that is so hot and strong he must release his anger in roars of firey rage.",
+			"specialty" : {
+				"name" : "Hell Steeds/Fire Wall",
+				"description" : "{Hell Steeds}\r\n\r\nHell Steeds gain 10 Health for every six completed hero levels and a two-hex breath attack. Fire Walls on Hegnaar’s side deal 20% more damage, including those created by Hell Steeds.",
+				"tooltip" : "Hell Steeds, Fire Wall"
 			}
 		}
 	}

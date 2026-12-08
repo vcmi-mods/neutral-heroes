@@ -1,77 +1,77 @@
 {
-	"cristian": {
-		"class": "drifterM",
-		"images": {
-			"large": "heroes/cristian/portraitLarge.png",
-			"small": "heroes/cristian/portraitSmall.png",
-			"specialtyLarge": "heroes/cristian/specialtyLarge.png",
-			"specialtySmall": "heroes/cristian/specialtySmall.png"
+	"cristian" : {
+		"class" : "drifterM",
+		"images" : {
+			"large" : "heroes/cristian/portraitLarge.png",
+			"small" : "heroes/cristian/portraitSmall.png",
+			"specialtyLarge" : "heroes/cristian/specialtyLarge.png",
+			"specialtySmall" : "heroes/cristian/specialtySmall.png"
 		},
-		"army": [
+		"army" : [
 			{
-				"creature": "arcticSharpshooter",
-				"min": 3,
-				"max": 6
+				"creature" : "arcticSharpshooter",
+				"min" : 3,
+				"max" : 6
 			},
 			{
-				"creature": "lavaSharpshooter",
-				"min": 2,
-				"max": 4
+				"creature" : "lavaSharpshooter",
+				"min" : 2,
+				"max" : 4
 			},
 			{
-				"creature": "sharpshooter",
-				"min": 1,
-				"max": 2
+				"creature" : "sharpshooter",
+				"min" : 1,
+				"max" : 2
 			}
 		],
-		"skills": [
+		"skills" : [
 			{
-				"skill": "archery",
-				"level": "advanced"
+				"skill" : "archery",
+				"level" : "advanced"
 			},
 			{
-				"skill": "leadership",
-				"level": "basic"
+				"skill" : "leadership",
+				"level" : "basic"
 			}
 		],
-		"specialty": {
-			"bonuses": {
-				"mercury": {
-					"type": "GENERATE_RESOURCE",
-					"subtype": "mercury",
-					"val": 1
+		"specialty" : {
+			"bonuses" : {
+				"mercury" : {
+					"type" : "GENERATE_RESOURCE",
+					"subtype" : "mercury",
+					"val" : 1
 				},
-				"arcticSharpshooter2lavaSharpshooter": {
-					"type": "SPECIAL_UPGRADE",
-					"limiters": [
+				"arcticSharpshooter2lavaSharpshooter" : {
+					"type" : "SPECIAL_UPGRADE",
+					"limiters" : [
 						{
-							"type": "CREATURE_TYPE_LIMITER",
-							"creature": "arcticSharpshooter",
-							"includeUpgrades": false
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "arcticSharpshooter",
+							"includeUpgrades" : false
 						}
 					],
-					"addInfo": "lavaSharpshooter"
+					"addInfo" : "lavaSharpshooter"
 				},
-				"lavaSharpshooter2arcticSharpshooter": {
-					"type": "SPECIAL_UPGRADE",
-					"limiters": [
+				"lavaSharpshooter2arcticSharpshooter" : {
+					"type" : "SPECIAL_UPGRADE",
+					"limiters" : [
 						{
-							"type": "CREATURE_TYPE_LIMITER",
-							"creature": "lavaSharpshooter",
-							"includeUpgrades": false
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "lavaSharpshooter",
+							"includeUpgrades" : false
 						}
 					],
-					"addInfo": "arcticSharpshooter"
+					"addInfo" : "arcticSharpshooter"
 				}
 			}
 		},
-		"texts": {
-			"name": "Cristian",
-			"biography": "Cristian is known as the 'General of Fire and Ice'. It is said his command of Sharpshooters are as at home in the freezing cold as they are in the firey volcanic lands.",
-			"specialty": {
-				"name": "Arctic and Lava Sharpshooters/Mercury",
-				"description": "{Arctic and Lava Sharpshooters}\r\n\r\nCristian can convert Arctic Sharpshooters into Lava Sharpshooters and vice versa. The conversion is free while both creatures have the same recruitment cost. Cristian generates 1 mercury daily.",
-				"tooltip": "Bonus: Arctic and Lava Sharpshooters, mercury"
+		"texts" : {
+			"name" : "Cristian",
+			"biography" : "Cristian is known as the 'General of Fire and Ice'. It is said his command of Sharpshooters are as at home in the freezing cold as they are in the firey volcanic lands.",
+			"specialty" : {
+				"name" : "Arctic and Lava Sharpshooters/Mercury",
+				"description" : "{Arctic and Lava Sharpshooters}\r\n\r\nCristian can convert Arctic Sharpshooters into Lava Sharpshooters and vice versa. The conversion is free while both creatures have the same recruitment cost. Cristian generates 1 mercury daily.",
+				"tooltip" : "Bonus: Arctic and Lava Sharpshooters, mercury"
 			}
 		}
 	}

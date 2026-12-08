@@ -1,72 +1,72 @@
 {
-	"melfis": {
-		"army": [
+	"melfis" : {
+		"army" : [
 			{
-				"creature": "rogue",
-				"max": 12,
-				"min": 6
+				"creature" : "rogue",
+				"max" : 12,
+				"min" : 6
 			},
 			{
-				"creature": "rogue",
-				"max": 12,
-				"min": 6
+				"creature" : "rogue",
+				"max" : 12,
+				"min" : 6
 			},
 			{
-				"creature": "nomad",
-				"max": 6,
-				"min": 4
+				"creature" : "nomad",
+				"max" : 6,
+				"min" : 4
 			}
 		],
-		"class": "drifterM",
-		"images": {
-			"large": "heroes/melfis/portraitLarge.png",
-			"small": "heroes/melfis/portraitSmall.png",
-			"specialtyLarge": "heroes/melfis/specialtyLarge.png",
-			"specialtySmall": "heroes/melfis/specialtySmall.png"
+		"class" : "drifterM",
+		"images" : {
+			"large" : "heroes/melfis/portraitLarge.png",
+			"small" : "heroes/melfis/portraitSmall.png",
+			"specialtyLarge" : "heroes/melfis/specialtyLarge.png",
+			"specialtySmall" : "heroes/melfis/specialtySmall.png"
 		},
-		"skills": [
+		"skills" : [
 			{
-				"level": "basic",
-				"skill": "luck"
+				"level" : "basic",
+				"skill" : "luck"
 			},
 			{
-				"level": "basic",
-				"skill": "tactics"
+				"level" : "basic",
+				"skill" : "tactics"
 			}
 		],
-		"specialty": {
-			"creature": "rogue",
-			"bonuses": {
-				"hate": {
-					"subtype": "gog",
-					"type": "HATE",
-					"val": 50
+		"specialty" : {
+			"creature" : "rogue",
+			"bonuses" : {
+				"hate" : {
+					"subtype" : "gog",
+					"type" : "HATE",
+					"val" : 50
 				},
-				"hate2": {
-					"subtype": "magog",
-					"type": "HATE",
-					"val": 50
+				"hate2" : {
+					"subtype" : "magog",
+					"type" : "HATE",
+					"val" : 50
 				},
-				"crystal": {
-					"subtype": "crystal",
-					"type": "GENERATE_RESOURCE",
-					"val": 1
+				"crystal" : {
+					"subtype" : "crystal",
+					"type" : "GENERATE_RESOURCE",
+					"val" : 1
 				},
-				"gems": {
-					"subtype": "gems",
-					"type": "GENERATE_RESOURCE",
-					"val": 1
+				"gems" : {
+					"subtype" : "gems",
+					"type" : "GENERATE_RESOURCE",
+					"val" : 1
 				}
 			},
-			"stepSize": 5
+			"stepSize" : 5
 		},
-		"texts": {
-			"biography": "Melfis was taken into the Thieves' Guild when his family was killed by a Magog attack of their village. As such he trained hard in the guild, becoming one of the most skilled of rogues, and rising through the chain of command, always keeping in mind his hatred of the Gog and Magog kind, always knowing he would one day hunt down and destroy the tribe that slaughtered his family.",
-			"name": "Melfis",
-			"specialty": {
-				"description": "{Rogues}\r\n\r\nIncreases Rogue Speed by 1 and their base Attack and Defense by 5% for every two completed hero levels (stat bonuses rounded up). All allied creatures deal 50% more damage to Gogs and Magogs. Generates 1 gem and 1 crystal daily.",
-				"name": "Rogues/Resources",
-				"tooltip": "Bonus: Rogues, hatred of Gogs and Magogs, gems and crystals"
+		"texts" : {
+			"biography" : "Melfis was taken into the Thieves' Guild when his family was killed by a Magog attack of their village. As such he trained hard in the guild, becoming one of the most skilled of rogues, and rising through the chain of command, always keeping in mind his hatred of the Gog and Magog kind, always knowing he would one day hunt down and destroy the tribe that slaughtered his family.",
+			"name" : "Melfis",
+			"specialty" : {
+				"description" : "{Rogues}\r\n\r\nIncreases Rogue Speed by 1 and their base Attack and Defense by 5% for every two completed hero levels (stat bonuses rounded up). All allied creatures deal 50% more damage to Gogs and Magogs. Generates 1 gem and 1 crystal daily.",
+				"name" : "Rogues/Resources",
+				"tooltip" : "Bonus: Rogues, hatred of Gogs and Magogs, gems and crystals"
 			}
 		}
 	}

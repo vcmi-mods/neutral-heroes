@@ -1,81 +1,81 @@
 {
-	"rashnar": {
-		"class": "drifterM",
-		"images": {
-			"large": "heroes/rashnar/portraitLarge.png",
-			"small": "heroes/rashnar/portraitSmall.png",
-			"specialtyLarge": "heroes/rashnar/specialtyLarge.png",
-			"specialtySmall": "heroes/rashnar/specialtySmall.png"
+	"rashnar" : {
+		"class" : "drifterM",
+		"images" : {
+			"large" : "heroes/rashnar/portraitLarge.png",
+			"small" : "heroes/rashnar/portraitSmall.png",
+			"specialtyLarge" : "heroes/rashnar/specialtyLarge.png",
+			"specialtySmall" : "heroes/rashnar/specialtySmall.png"
 		},
-		"army": [
+		"army" : [
 			{
-				"creature": "werewolf",
-				"min": 4,
-				"max": 8
+				"creature" : "werewolf",
+				"min" : 4,
+				"max" : 8
 			},
 			{
-				"creature": "cerberus",
-				"min": 5,
-				"max": 10
+				"creature" : "cerberus",
+				"min" : 5,
+				"max" : 10
 			},
 			{
-				"creature": "hellSteed",
-				"min": 1,
-				"max": 2
+				"creature" : "hellSteed",
+				"min" : 1,
+				"max" : 2
 			}
 		],
-		"skills": [
+		"skills" : [
 			{
-				"skill": "waterMagic",
-				"level": "basic"
+				"skill" : "waterMagic",
+				"level" : "basic"
 			},
 			{
-				"skill": "tactics",
-				"level": "basic"
+				"skill" : "tactics",
+				"level" : "basic"
 			},
 			{
-				"skill": "artillery",
-				"level": "basic"
+				"skill" : "artillery",
+				"level" : "basic"
 			}
 		],
-		"specialty": {
-			"bonuses": {
-				"LIFE_DRAIN": {
-					"type": "BATTLE_EVENT_TRIGGER",
-					"subtype": "lifeDrain",
-					"val": 10,
-					"limiters": [
+		"specialty" : {
+			"bonuses" : {
+				"LIFE_DRAIN" : {
+					"type" : "BATTLE_EVENT_TRIGGER",
+					"subtype" : "lifeDrain",
+					"val" : 10,
+					"limiters" : [
 						{
-							"type": "CREATURE_TYPE_LIMITER",
-							"creature": "werewolf",
-							"includeUpgrades": false
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "werewolf",
+							"includeUpgrades" : false
 						}
 					]
 				},
-				"UNLIMITED_RETALIATIONS": {
-					"type": "UNLIMITED_RETALIATIONS",
-					"limiters": [
+				"UNLIMITED_RETALIATIONS" : {
+					"type" : "UNLIMITED_RETALIATIONS",
+					"limiters" : [
 						{
-							"type": "CREATURE_TYPE_LIMITER",
-							"creature": "werewolf",
-							"includeUpgrades": false
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "werewolf",
+							"includeUpgrades" : false
 						}
 					]
 				},
-				"crystal": {
-					"type": "GENERATE_RESOURCE",
-					"subtype": "crystal",
-					"val": 1
+				"crystal" : {
+					"type" : "GENERATE_RESOURCE",
+					"subtype" : "crystal",
+					"val" : 1
 				}
 			}
 		},
-		"texts": {
-			"name": "Rashnar",
-			"biography": "Rashnar the wolflord is said to be the fiercest, most feared werewolf in all the land, and he is definitively the alpha wolf of any pack in his command.",
-			"specialty": {
-				"name": "Werewolves/Crystal",
-				"description": "{Werewolves}\r\n\r\nWerewolves under Rashnar’s command gain unlimited retaliations and restore health equal to 10% of damage dealt to living creatures, resurrecting fallen members of their stack. Rashnar generates 1 crystal daily.",
-				"tooltip": "Werewolves, Crystal"
+		"texts" : {
+			"name" : "Rashnar",
+			"biography" : "Rashnar the wolflord is said to be the fiercest, most feared werewolf in all the land, and he is definitively the alpha wolf of any pack in his command.",
+			"specialty" : {
+				"name" : "Werewolves/Crystal",
+				"description" : "{Werewolves}\r\n\r\nWerewolves under Rashnar’s command gain unlimited retaliations and restore health equal to 10% of damage dealt to living creatures, resurrecting fallen members of their stack. Rashnar generates 1 crystal daily.",
+				"tooltip" : "Werewolves, Crystal"
 			}
 		}
 	}

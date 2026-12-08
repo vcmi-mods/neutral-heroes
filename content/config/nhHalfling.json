@@ -1,77 +1,77 @@
 {
-	"nhHalfling": {
-		"special": true,
-		"name": {
-			"singular": "Scout",
-			"plural": "Scouts"
+	"nhHalfling" : {
+		"special" : true,
+		"name" : {
+			"singular" : "Scout",
+			"plural" : "Scouts"
 		},
-		"faction": "neutral",
-		"level": 0,
-		"cost": {
-			"gold": 2000
+		"faction" : "neutral",
+		"level" : 0,
+		"cost" : {
+			"gold" : 2000
 		},
-		"speed": 5,
-		"hitPoints": 60,
-		"shots": 24,
-		"attack": 5,
-		"defense": 5,
-		"damage": {
-			"min": 5,
-			"max": 15
+		"speed" : 5,
+		"hitPoints" : 60,
+		"shots" : 24,
+		"attack" : 5,
+		"defense" : 5,
+		"damage" : {
+			"min" : 5,
+			"max" : 15
 		},
-		"fightValue": 916,
-		"aiValue": 1021,
-		"growth": 1,
-		"abilities": {
-			"canShoot": {
-				"type": "SHOOTER"
+		"fightValue" : 916,
+		"aiValue" : 1021,
+		"growth" : 1,
+		"abilities" : {
+			"canShoot" : {
+				"type" : "SHOOTER"
 			},
-			"magicResistance": {
-				"type": "SPELL_DAMAGE_REDUCTION",
-				"subtype": "any",
-				"val": 5
+			"magicResistance" : {
+				"type" : "SPELL_DAMAGE_REDUCTION",
+				"subtype" : "any",
+				"val" : 5
 			},
-			"enchant": {
-				"type": "CREATURE_ENCHANT_POWER",
-				"val": 1
+			"enchant" : {
+				"type" : "CREATURE_ENCHANT_POWER",
+				"val" : 1
 			},
-			"canCast": {
-				"type": "SPELLCASTER",
-				"subtype": "misfortune",
-				"val": 3
+			"canCast" : {
+				"type" : "SPELLCASTER",
+				"subtype" : "misfortune",
+				"val" : 3
 			},
-			"castsAmount": {
-				"type": "CASTS",
-				"val": 1
+			"castsAmount" : {
+				"type" : "CASTS",
+				"val" : 1
 			},
-			"spellpower": {
-				"type": "CREATURE_SPELL_POWER",
-				"val": 100
+			"spellpower" : {
+				"type" : "CREATURE_SPELL_POWER",
+				"val" : 100
 			}
 		},
-		"graphics": {
-			"iconSmall": "creatures/scout/chalf63.png",
-			"iconLarge": "creatures/scout/chalf59.png",
-			"map": "creatures/scout/mapCHalful.def",
-			"animation": "creatures/scout/CHalful.def",
-			"timeBetweenFidgets": 1,
-			"animationTime": {
-				"walk": 1,
-				"attack": 1,
-				"idle": 10
+		"graphics" : {
+			"iconSmall" : "creatures/scout/chalf63.png",
+			"iconLarge" : "creatures/scout/chalf59.png",
+			"map" : "creatures/scout/mapCHalful.def",
+			"animation" : "creatures/scout/CHalful.def",
+			"timeBetweenFidgets" : 1,
+			"animationTime" : {
+				"walk" : 1,
+				"attack" : 1,
+				"idle" : 10
 			},
-			"missile": {
-				"projectile": "PHALF.DEF",
-				"attackClimaxFrame": 6,
-				"offset": {
-					"lowerX": 62,
-					"lowerY": -93,
-					"middleX": 62,
-					"middleY": -93,
-					"upperX": 62,
-					"upperY": -93
+			"missile" : {
+				"projectile" : "PHALF.DEF",
+				"attackClimaxFrame" : 6,
+				"offset" : {
+					"lowerX" : 62,
+					"lowerY" : -93,
+					"middleX" : 62,
+					"middleY" : -93,
+					"upperX" : 62,
+					"upperY" : -93
 				},
-				"frameAngles": [
+				"frameAngles" : [
 					90,
 					72,
 					45,
@@ -87,14 +87,14 @@
 				]
 			}
 		},
-		"sound": {
-			"attack": "HALFATTK.wav",
-			"defend": "HALFDFND.wav",
-			"killed": "HALFKILL.wav",
-			"move": "HALFMOVE.wav",
-			"shoot": "HALFSHOT.wav",
-			"wince": "HALFWNCE.wav"
+		"sound" : {
+			"attack" : "HALFATTK.wav",
+			"defend" : "HALFDFND.wav",
+			"killed" : "HALFKILL.wav",
+			"move" : "HALFMOVE.wav",
+			"shoot" : "HALFSHOT.wav",
+			"wince" : "HALFWNCE.wav"
 		},
-		"description": "{Scout}\r\n\r\nThe commander of both Drifter classes. The Scout is a ranged combatant with 24 base shots, 60 base Health and 5% resistance to spell damage. The Scout can cast expert Misfortune once per battle before additional commander bonuses. When negative luck is disabled, Misfortune can only reduce positive luck to zero. The active commander system governs progression; Stack Experience does not apply."
+		"description" : "{Scout}\r\n\r\nThe commander of both Drifter classes. The Scout is a ranged combatant with 24 base shots, 60 base Health and 5% resistance to spell damage. The Scout can cast expert Misfortune once per battle before additional commander bonuses. When negative luck is disabled, Misfortune can only reduce positive luck to zero. The active commander system governs progression; Stack Experience does not apply."
 	}
 }

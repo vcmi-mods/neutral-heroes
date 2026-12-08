@@ -1,12 +1,12 @@
 {
-	"entries": {
-		"neutral-heroes.wiki.drifters": {
-			"name": "neutral-heroes.wiki.drifters.name",
-			"description": "neutral-heroes.wiki.drifters.description"
+	"entries" : {
+		"neutral-heroes.wiki.drifters" : {
+			"name" : "neutral-heroes.wiki.drifters.name",
+			"description" : "neutral-heroes.wiki.drifters.description"
 		},
-		"neutral-heroes.wiki.golems": {
-			"name": "neutral-heroes.wiki.golems.name",
-			"description": "neutral-heroes.wiki.golems.description"
+		"neutral-heroes.wiki.golems" : {
+			"name" : "neutral-heroes.wiki.golems.name",
+			"description" : "neutral-heroes.wiki.golems.description"
 		}
 	}
 }

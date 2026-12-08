@@ -122,5 +122,7 @@
 	"spell.neutral-heroes.summonStoneGolem.name": "Przywołaj Golemy Kamienne",
 	"mod.name": "Bohaterowie Neutralni",
 	"mod.description": "Mod dodaje klasę bohaterów neutralnych zwanych Wędrowcami. Wędrowców można zrekrutować w Tawernie, ale nie można ich wybrać na bohatera początkowego.",
-	"creatures.neutral-heroes.nhHalfling.description": "{Zwiadowca}\r\n\r\nDowódca obu klas Wędrowców. Zwiadowca walczy na dystans, ma bazowo 24 strzały, 60 PŻ i 5% odporności na obrażenia zaklęć. Może raz na bitwę rzucić eksperckiego Pecha, przed uwzględnieniem dodatkowych bonusów dowódcy. Gdy ujemne szczęście jest wyłączone, Pech może obniżyć dodatnie szczęście najwyżej do zera. Rozwój zależy od aktywnego systemu dowódców; doświadczenie oddziałów nie ma zastosowania."
+	"creatures.neutral-heroes.nhHalfling.description": "{Zwiadowca}\r\n\r\nDowódca obu klas Wędrowców. Zwiadowca walczy na dystans, ma bazowo 24 strzały, 60 PŻ i 5% odporności na obrażenia zaklęć. Może raz na bitwę rzucić eksperckiego Pecha, przed uwzględnieniem dodatkowych bonusów dowódcy. Gdy ujemne szczęście jest wyłączone, Pech może obniżyć dodatnie szczęście najwyżej do zera. Rozwój zależy od aktywnego systemu dowódców; doświadczenie oddziałów nie ma zastosowania.",
+	"mod.hotagamebalance.name": "Balans bohaterów HotA",
+	"mod.hotagamebalance.description": "Dostosowuje specjalizacje odpowiednich Wędrowców do balansu HotA."
 }

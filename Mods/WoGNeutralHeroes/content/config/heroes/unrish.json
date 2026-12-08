@@ -1,187 +1,187 @@
 {
-	"unrish": {
-		"class": "drifterF",
-		"female": true,
-		"images": {
-			"large": "heroes/unrish/portraitLarge.png",
-			"small": "heroes/unrish/portraitSmall.png",
-			"specialtyLarge": "heroes/unrish/specialtyLarge.png",
-			"specialtySmall": "heroes/unrish/specialtySmall.png"
+	"unrish" : {
+		"class" : "drifterF",
+		"female" : true,
+		"images" : {
+			"large" : "heroes/unrish/portraitLarge.png",
+			"small" : "heroes/unrish/portraitSmall.png",
+			"specialtyLarge" : "heroes/unrish/specialtyLarge.png",
+			"specialtySmall" : "heroes/unrish/specialtySmall.png"
 		},
-		"army": [
+		"army" : [
 			{
-				"creature": "airMessenger",
-				"min": 4,
-				"max": 12
+				"creature" : "airMessenger",
+				"min" : 4,
+				"max" : 12
 			},
 			{
-				"creature": "waterMessenger",
-				"min": 6,
-				"max": 10
+				"creature" : "waterMessenger",
+				"min" : 6,
+				"max" : 10
 			}
 		],
-		"skills": [
+		"skills" : [
 			{
-				"skill": "wisdom",
-				"level": "basic"
+				"skill" : "wisdom",
+				"level" : "basic"
 			},
 			{
-				"skill": "intelligence",
-				"level": "basic"
+				"skill" : "intelligence",
+				"level" : "basic"
 			},
 			{
-				"skill": "sorcery",
-				"level": "basic"
+				"skill" : "sorcery",
+				"level" : "basic"
 			}
 		],
-		"specialty": {
-			"bonuses": {
-				"gems": {
-					"type": "GENERATE_RESOURCE",
-					"subtype": "gems",
-					"val": 1
+		"specialty" : {
+			"bonuses" : {
+				"gems" : {
+					"type" : "GENERATE_RESOURCE",
+					"subtype" : "gems",
+					"val" : 1
 				},
-				"fireMessenger2airMessenger": {
-					"type": "SPECIAL_UPGRADE",
-					"limiters": [
+				"fireMessenger2airMessenger" : {
+					"type" : "SPECIAL_UPGRADE",
+					"limiters" : [
 						{
-							"type": "CREATURE_TYPE_LIMITER",
-							"creature": "fireMessenger",
-							"includeUpgrades": false
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "fireMessenger",
+							"includeUpgrades" : false
 						}
 					],
-					"addInfo": "airMessenger"
+					"addInfo" : "airMessenger"
 				},
-				"fireMessenger2earthMessenger": {
-					"type": "SPECIAL_UPGRADE",
-					"limiters": [
+				"fireMessenger2earthMessenger" : {
+					"type" : "SPECIAL_UPGRADE",
+					"limiters" : [
 						{
-							"type": "CREATURE_TYPE_LIMITER",
-							"creature": "fireMessenger",
-							"includeUpgrades": false
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "fireMessenger",
+							"includeUpgrades" : false
 						}
 					],
-					"addInfo": "earthMessenger"
+					"addInfo" : "earthMessenger"
 				},
-				"fireMessenger2waterMessenger": {
-					"type": "SPECIAL_UPGRADE",
-					"limiters": [
+				"fireMessenger2waterMessenger" : {
+					"type" : "SPECIAL_UPGRADE",
+					"limiters" : [
 						{
-							"type": "CREATURE_TYPE_LIMITER",
-							"creature": "fireMessenger",
-							"includeUpgrades": false
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "fireMessenger",
+							"includeUpgrades" : false
 						}
 					],
-					"addInfo": "waterMessenger"
+					"addInfo" : "waterMessenger"
 				},
-				"airMessenger2fireMessenger": {
-					"type": "SPECIAL_UPGRADE",
-					"limiters": [
+				"airMessenger2fireMessenger" : {
+					"type" : "SPECIAL_UPGRADE",
+					"limiters" : [
 						{
-							"type": "CREATURE_TYPE_LIMITER",
-							"creature": "airMessenger",
-							"includeUpgrades": false
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "airMessenger",
+							"includeUpgrades" : false
 						}
 					],
-					"addInfo": "fireMessenger"
+					"addInfo" : "fireMessenger"
 				},
-				"airMessenger2earthMessenger": {
-					"type": "SPECIAL_UPGRADE",
-					"limiters": [
+				"airMessenger2earthMessenger" : {
+					"type" : "SPECIAL_UPGRADE",
+					"limiters" : [
 						{
-							"type": "CREATURE_TYPE_LIMITER",
-							"creature": "airMessenger",
-							"includeUpgrades": false
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "airMessenger",
+							"includeUpgrades" : false
 						}
 					],
-					"addInfo": "earthMessenger"
+					"addInfo" : "earthMessenger"
 				},
-				"airMessenger2waterMessenger": {
-					"type": "SPECIAL_UPGRADE",
-					"limiters": [
+				"airMessenger2waterMessenger" : {
+					"type" : "SPECIAL_UPGRADE",
+					"limiters" : [
 						{
-							"type": "CREATURE_TYPE_LIMITER",
-							"creature": "airMessenger",
-							"includeUpgrades": false
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "airMessenger",
+							"includeUpgrades" : false
 						}
 					],
-					"addInfo": "waterMessenger"
+					"addInfo" : "waterMessenger"
 				},
-				"earthMessenger2fireMessenger": {
-					"type": "SPECIAL_UPGRADE",
-					"limiters": [
+				"earthMessenger2fireMessenger" : {
+					"type" : "SPECIAL_UPGRADE",
+					"limiters" : [
 						{
-							"type": "CREATURE_TYPE_LIMITER",
-							"creature": "earthMessenger",
-							"includeUpgrades": false
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "earthMessenger",
+							"includeUpgrades" : false
 						}
 					],
-					"addInfo": "fireMessenger"
+					"addInfo" : "fireMessenger"
 				},
-				"earthMessenger2airMessenger": {
-					"type": "SPECIAL_UPGRADE",
-					"limiters": [
+				"earthMessenger2airMessenger" : {
+					"type" : "SPECIAL_UPGRADE",
+					"limiters" : [
 						{
-							"type": "CREATURE_TYPE_LIMITER",
-							"creature": "earthMessenger",
-							"includeUpgrades": false
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "earthMessenger",
+							"includeUpgrades" : false
 						}
 					],
-					"addInfo": "airMessenger"
+					"addInfo" : "airMessenger"
 				},
-				"earthMessenger2waterMessenger": {
-					"type": "SPECIAL_UPGRADE",
-					"limiters": [
+				"earthMessenger2waterMessenger" : {
+					"type" : "SPECIAL_UPGRADE",
+					"limiters" : [
 						{
-							"type": "CREATURE_TYPE_LIMITER",
-							"creature": "earthMessenger",
-							"includeUpgrades": false
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "earthMessenger",
+							"includeUpgrades" : false
 						}
 					],
-					"addInfo": "waterMessenger"
+					"addInfo" : "waterMessenger"
 				},
-				"waterMessenger2fireMessenger": {
-					"type": "SPECIAL_UPGRADE",
-					"limiters": [
+				"waterMessenger2fireMessenger" : {
+					"type" : "SPECIAL_UPGRADE",
+					"limiters" : [
 						{
-							"type": "CREATURE_TYPE_LIMITER",
-							"creature": "waterMessenger",
-							"includeUpgrades": false
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "waterMessenger",
+							"includeUpgrades" : false
 						}
 					],
-					"addInfo": "fireMessenger"
+					"addInfo" : "fireMessenger"
 				},
-				"waterMessenger2airMessenger": {
-					"type": "SPECIAL_UPGRADE",
-					"limiters": [
+				"waterMessenger2airMessenger" : {
+					"type" : "SPECIAL_UPGRADE",
+					"limiters" : [
 						{
-							"type": "CREATURE_TYPE_LIMITER",
-							"creature": "waterMessenger",
-							"includeUpgrades": false
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "waterMessenger",
+							"includeUpgrades" : false
 						}
 					],
-					"addInfo": "airMessenger"
+					"addInfo" : "airMessenger"
 				},
-				"waterMessenger2earthMessenger": {
-					"type": "SPECIAL_UPGRADE",
-					"limiters": [
+				"waterMessenger2earthMessenger" : {
+					"type" : "SPECIAL_UPGRADE",
+					"limiters" : [
 						{
-							"type": "CREATURE_TYPE_LIMITER",
-							"creature": "waterMessenger",
-							"includeUpgrades": false
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "waterMessenger",
+							"includeUpgrades" : false
 						}
 					],
-					"addInfo": "earthMessenger"
+					"addInfo" : "earthMessenger"
 				}
 			}
 		},
-		"texts": {
-			"name": "Unrish",
-			"biography": "Unrish is known as the 'Harbinger of Doom'. It is known throughout the land that when Unrish is sent to deliver a message, that message is usually followed by the destruction of her intended recipients.",
-			"specialty": {
-				"name": "Messengers/Gems",
-				"description": "{Messengers}\r\n\r\nUnrish can convert any of the four elemental Messengers into any of the other three types. Conversion is free while their recruitment costs are equal. Unrish generates 1 gem daily.",
-				"tooltip": "Messengers, Gems"
+		"texts" : {
+			"name" : "Unrish",
+			"biography" : "Unrish is known as the 'Harbinger of Doom'. It is known throughout the land that when Unrish is sent to deliver a message, that message is usually followed by the destruction of her intended recipients.",
+			"specialty" : {
+				"name" : "Messengers/Gems",
+				"description" : "{Messengers}\r\n\r\nUnrish can convert any of the four elemental Messengers into any of the other three types. Conversion is free while their recruitment costs are equal. Unrish generates 1 gem daily.",
+				"tooltip" : "Messengers, Gems"
 			}
 		}
 	}

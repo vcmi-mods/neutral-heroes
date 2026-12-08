@@ -1,107 +1,107 @@
 {
-	"kharnus": {
-		"army": [
+	"kharnus" : {
+		"army" : [
 			{
-				"creature": "boar",
-				"max": 14,
-				"min": 7
+				"creature" : "boar",
+				"max" : 14,
+				"min" : 7
 			},
 			{
-				"creature": "boar",
-				"max": 10,
-				"min": 5
+				"creature" : "boar",
+				"max" : 10,
+				"min" : 5
 			},
 			{
-				"creature": "goblin",
-				"max": 10,
-				"min": 5
+				"creature" : "goblin",
+				"max" : 10,
+				"min" : 5
 			}
 		],
-		"class": "drifterM",
-		"images": {
-			"large": "heroes/kharnus/portraitLarge.png",
-			"small": "heroes/kharnus/portraitSmall.png",
-			"specialtyLarge": "heroes/kharnus/specialtyLarge.png",
-			"specialtySmall": "heroes/kharnus/specialtySmall.png"
+		"class" : "drifterM",
+		"images" : {
+			"large" : "heroes/kharnus/portraitLarge.png",
+			"small" : "heroes/kharnus/portraitSmall.png",
+			"specialtyLarge" : "heroes/kharnus/specialtyLarge.png",
+			"specialtySmall" : "heroes/kharnus/specialtySmall.png"
 		},
-		"skills": [
+		"skills" : [
 			{
-				"level": "advanced",
-				"skill": "offence"
+				"level" : "advanced",
+				"skill" : "offence"
 			},
 			{
-				"level": "basic",
-				"skill": "armorer"
+				"level" : "basic",
+				"skill" : "armorer"
 			},
 			{
-				"level": "basic",
-				"skill": "ballistics"
+				"level" : "basic",
+				"skill" : "ballistics"
 			}
 		],
-		"specialty": {
-			"bonuses": {
-				"JOUSTING": {
-					"limiters": [
+		"specialty" : {
+			"bonuses" : {
+				"JOUSTING" : {
+					"limiters" : [
 						{
-							"type": "CREATURE_TYPE_LIMITER",
-							"creature": "boar",
-							"includeUpgrades": false
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "boar",
+							"includeUpgrades" : false
 						}
 					],
-					"type": "JOUSTING",
-					"val": 5
+					"type" : "JOUSTING",
+					"val" : 5
 				},
-				"attack": {
-					"limiters": [
+				"attack" : {
+					"limiters" : [
 						{
-							"type": "CREATURE_TYPE_LIMITER",
-							"creature": "boar",
-							"includeUpgrades": false
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "boar",
+							"includeUpgrades" : false
 						}
 					],
-					"subtype": "attack",
-					"type": "PRIMARY_SKILL",
-					"updater": {
-						"type": "GROWS_WITH_LEVEL",
-						"valPer20": 12,
-						"stepSize": 2
+					"subtype" : "attack",
+					"type" : "PRIMARY_SKILL",
+					"updater" : {
+						"type" : "GROWS_WITH_LEVEL",
+						"valPer20" : 12,
+						"stepSize" : 2
 					}
 				},
-				"defence": {
-					"limiters": [
+				"defence" : {
+					"limiters" : [
 						{
-							"type": "CREATURE_TYPE_LIMITER",
-							"creature": "boar",
-							"includeUpgrades": false
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "boar",
+							"includeUpgrades" : false
 						}
 					],
-					"subtype": "defence",
-					"type": "PRIMARY_SKILL",
-					"updater": {
-						"type": "GROWS_WITH_LEVEL",
-						"valPer20": 12,
-						"stepSize": 2
+					"subtype" : "defence",
+					"type" : "PRIMARY_SKILL",
+					"updater" : {
+						"type" : "GROWS_WITH_LEVEL",
+						"valPer20" : 12,
+						"stepSize" : 2
 					}
 				},
-				"ore": {
-					"subtype": "ore",
-					"type": "GENERATE_RESOURCE",
-					"val": 1
+				"ore" : {
+					"subtype" : "ore",
+					"type" : "GENERATE_RESOURCE",
+					"val" : 1
 				},
-				"wood": {
-					"subtype": "wood",
-					"type": "GENERATE_RESOURCE",
-					"val": 1
+				"wood" : {
+					"subtype" : "wood",
+					"type" : "GENERATE_RESOURCE",
+					"val" : 1
 				}
 			}
 		},
-		"texts": {
-			"biography": "Kharnus has always been an admirer of the human cavaliers, even when fighting against them. He found these noble knights so inspirational he studied them for years, and then trained his cadre of Boar riders to great degree. Now his Boar Brigade is a match for any cavalry unit they take on, and has earned the grudging respect of many a general.",
-			"name": "Kharnus",
-			"specialty": {
-				"description": "{Boars}\r\n\r\nBoars gain Attack and Defense equal to 60% of the number of completed two-level steps of Kharnus, rounded up. They deal 5% extra damage per hex travelled before a melee attack. Kharnus generates 1 wood and 1 ore daily.",
-				"name": "Boars/Wood/Ore",
-				"tooltip": "Bonus: Boars, wood, ore"
+		"texts" : {
+			"biography" : "Kharnus has always been an admirer of the human cavaliers, even when fighting against them. He found these noble knights so inspirational he studied them for years, and then trained his cadre of Boar riders to great degree. Now his Boar Brigade is a match for any cavalry unit they take on, and has earned the grudging respect of many a general.",
+			"name" : "Kharnus",
+			"specialty" : {
+				"description" : "{Boars}\r\n\r\nBoars gain Attack and Defense equal to 60% of the number of completed two-level steps of Kharnus, rounded up. They deal 5% extra damage per hex travelled before a melee attack. Kharnus generates 1 wood and 1 ore daily.",
+				"name" : "Boars/Wood/Ore",
+				"tooltip" : "Bonus: Boars, wood, ore"
 			}
 		}
 	}

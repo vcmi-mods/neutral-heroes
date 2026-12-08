@@ -1,18 +1,18 @@
 {
-	"name": "WoG Neutral Heroes",
-	"description": "WoG neutral heroes",
-	"modType": "Compatibility",
-	"author": "",
-	"contact": "",
-	"licenseName": "",
-	"licenseURL": "",
-	"version": "1.9",
-	"keepDisabled": false,
-	"depends": [
+	"name" : "WoG Neutral Heroes",
+	"description" : "WoG neutral heroes",
+	"modType" : "Compatibility",
+	"author" : "",
+	"contact" : "",
+	"licenseName" : "",
+	"licenseURL" : "",
+	"version" : "1.9",
+	"keepDisabled" : false,
+	"depends" : [
 		"wake-of-gods.creatures",
 		"wake-of-gods.messengersandemissaries"
 	],
-	"heroes": [
+	"heroes" : [
 		"config/heroes/cristian",
 		"config/heroes/cyrilla",
 		"config/heroes/dankan",
@@ -25,50 +25,50 @@
 		"config/heroes/sherkan",
 		"config/heroes/unrish"
 	],
-	"changelog": {
-		"1.1": [
+	"changelog" : {
+		"1.1" : [
 			"Corrected specialty bonuses and descriptions."
 		],
-		"1.2": [
+		"1.2" : [
 			"Fixed Rossa land movement condition using a hidden Ghost presence bonus."
 		],
-		"1.3": [
+		"1.3" : [
 			"Clarified Sherkan acid breath and daily darkness specialty; retained all gameplay values."
 		],
-		"1.4": [
+		"1.4" : [
 			"Fixed Hegnaar Fire Wall trigger bonus and restored documented Hell Steed health scaling."
 		],
-		"1.5": [
+		"1.5" : [
 			"Cyrilla starts with Lightning Bolt; clarified mana channeling and Dankan faction alignment mixing."
 		],
-		"1.6": [
+		"1.6" : [
 			"Dankan now mixes unaligned creatures with good and neutral factions for morale.",
 			"Simplified Cyrilla starting spell identifier."
 		],
-		"1.7": [
+		"1.7" : [
 			"Clarified Cristian reversible Sharpshooter conversion and resource generation."
 		],
-		"1.8": [
+		"1.8" : [
 			"Clarified Morgana spell costs and mana regeneration, Rashnar life drain, Sergiush rebirth and opening Precision, and Unrish Messenger conversions.",
 			"Corrected Polish War Zealot name and Unrish biography pronouns. Preserved all gameplay values and starting armies."
 		],
-		"1.9": [
+		"1.9" : [
 			"Added English/Polish glossary entries for reversible conversions and WoG battle specialties."
 		]
 	},
-	"bonuses": {
-		"ROSSA_GHOST_PRESENT": {
-			"hidden": true
+	"bonuses" : {
+		"ROSSA_GHOST_PRESENT" : {
+			"hidden" : true
 		}
 	},
-	"creatures": [
+	"creatures" : [
 		"config/rossaGhost"
 	],
-	"translations": [
+	"translations" : [
 		"translations/wikiEnglish.json"
 	],
-	"polish": {
-		"translations": [
+	"polish" : {
+		"translations" : [
 			"translations/wikiPolish.json"
 		]
 	}

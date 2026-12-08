@@ -1,103 +1,103 @@
 {
-	"orma": {
-		"army": [
+	"orma" : {
+		"army" : [
 			{
-				"creature": "halfling",
-				"max": 30,
-				"min": 15
+				"creature" : "halfling",
+				"max" : 30,
+				"min" : 15
 			},
 			{
-				"creature": "halfling",
-				"max": 20,
-				"min": 12
+				"creature" : "halfling",
+				"max" : 20,
+				"min" : 12
 			},
 			{
-				"creature": "dwarf",
-				"max": 14,
-				"min": 8
+				"creature" : "dwarf",
+				"max" : 14,
+				"min" : 8
 			}
 		],
-		"class": "drifterF",
-		"images": {
-			"large": "heroes/orma/portraitLarge.png",
-			"small": "heroes/orma/portraitSmall.png",
-			"specialtyLarge": "heroes/orma/specialtyLarge.png",
-			"specialtySmall": "heroes/orma/specialtySmall.png"
+		"class" : "drifterF",
+		"images" : {
+			"large" : "heroes/orma/portraitLarge.png",
+			"small" : "heroes/orma/portraitSmall.png",
+			"specialtyLarge" : "heroes/orma/specialtyLarge.png",
+			"specialtySmall" : "heroes/orma/specialtySmall.png"
 		},
-		"skills": [
+		"skills" : [
 			{
-				"level": "advanced",
-				"skill": "archery"
+				"level" : "advanced",
+				"skill" : "archery"
 			},
 			{
-				"level": "advanced",
-				"skill": "luck"
+				"level" : "advanced",
+				"skill" : "luck"
 			}
 		],
-		"specialty": {
-			"bonuses": {
-				"freeShooting": {
-					"limiters": [
+		"specialty" : {
+			"bonuses" : {
+				"freeShooting" : {
+					"limiters" : [
 						{
-							"type": "CREATURE_TYPE_LIMITER",
-							"creature": "halfling",
-							"includeUpgrades": false
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "halfling",
+							"includeUpgrades" : false
 						}
 					],
-					"type": "FREE_SHOOTING",
-					"val": 20
+					"type" : "FREE_SHOOTING",
+					"val" : 20
 				},
-				"attack": {
-					"limiters": [
+				"attack" : {
+					"limiters" : [
 						{
-							"type": "CREATURE_TYPE_LIMITER",
-							"creature": "halfling",
-							"includeUpgrades": false
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "halfling",
+							"includeUpgrades" : false
 						}
 					],
-					"subtype": "attack",
-					"type": "PRIMARY_SKILL",
-					"updater": {
-						"type": "GROWS_WITH_LEVEL",
-						"valPer20": 4,
-						"stepSize": 1
+					"subtype" : "attack",
+					"type" : "PRIMARY_SKILL",
+					"updater" : {
+						"type" : "GROWS_WITH_LEVEL",
+						"valPer20" : 4,
+						"stepSize" : 1
 					}
 				},
-				"defence": {
-					"limiters": [
+				"defence" : {
+					"limiters" : [
 						{
-							"type": "CREATURE_TYPE_LIMITER",
-							"creature": "halfling",
-							"includeUpgrades": false
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "halfling",
+							"includeUpgrades" : false
 						}
 					],
-					"subtype": "defence",
-					"type": "PRIMARY_SKILL",
-					"updater": {
-						"type": "GROWS_WITH_LEVEL",
-						"valPer20": 2,
-						"stepSize": 1
+					"subtype" : "defence",
+					"type" : "PRIMARY_SKILL",
+					"updater" : {
+						"type" : "GROWS_WITH_LEVEL",
+						"valPer20" : 2,
+						"stepSize" : 1
 					}
 				},
-				"magicArrow": {
-					"subtype": "magicArrow",
-					"type": "SPECIFIC_SPELL_DAMAGE",
-					"val": 35,
-					"valueType": "BASE_NUMBER"
+				"magicArrow" : {
+					"subtype" : "magicArrow",
+					"type" : "SPECIFIC_SPELL_DAMAGE",
+					"val" : 35,
+					"valueType" : "BASE_NUMBER"
 				}
 			}
 		},
-		"female": true,
-		"texts": {
-			"biography": "Leader of the halfling's community, Orma is beloved by her peoples. In combat she is fearless and wise, and it is said she can hurl energy stones with the accuracy of the strongest Magic Arrow spell.",
-			"name": "Orma",
-			"specialty": {
-				"description": "{Halflings}\r\n\r\nHalflings gain Attack equal to 20% of Orma’s level and Defense equal to 10% of her level, rounded up to whole points. They can shoot even when blocked by adjacent enemies. Her Magic Arrow deals 35% more damage.",
-				"name": "Halflings/Magic Arrow",
-				"tooltip": "Bonus: Halflings, magic arrow"
+		"female" : true,
+		"texts" : {
+			"biography" : "Leader of the halfling's community, Orma is beloved by her peoples. In combat she is fearless and wise, and it is said she can hurl energy stones with the accuracy of the strongest Magic Arrow spell.",
+			"name" : "Orma",
+			"specialty" : {
+				"description" : "{Halflings}\r\n\r\nHalflings gain Attack equal to 20% of Orma’s level and Defense equal to 10% of her level, rounded up to whole points. They can shoot even when blocked by adjacent enemies. Her Magic Arrow deals 35% more damage.",
+				"name" : "Halflings/Magic Arrow",
+				"tooltip" : "Bonus: Halflings, magic arrow"
 			}
 		},
-		"spellbook": [
+		"spellbook" : [
 			"magicArrow"
 		]
 	}

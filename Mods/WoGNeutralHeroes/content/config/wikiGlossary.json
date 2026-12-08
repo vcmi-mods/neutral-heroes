@@ -1,12 +1,12 @@
 {
-	"entries": {
-		"neutral-heroes.wiki.conversions": {
-			"name": "neutral-heroes.wiki.conversions.name",
-			"description": "neutral-heroes.wiki.conversions.description"
+	"entries" : {
+		"neutral-heroes.wiki.conversions" : {
+			"name" : "neutral-heroes.wiki.conversions.name",
+			"description" : "neutral-heroes.wiki.conversions.description"
 		},
-		"neutral-heroes.wiki.wog-battle": {
-			"name": "neutral-heroes.wiki.wog-battle.name",
-			"description": "neutral-heroes.wiki.wog-battle.description"
+		"neutral-heroes.wiki.wog-battle" : {
+			"name" : "neutral-heroes.wiki.wog-battle.name",
+			"description" : "neutral-heroes.wiki.wog-battle.description"
 		}
 	}
 }
