@@ -1,0 +1,4 @@
+{
+	"neutral-heroes.wiki.hota-balance.name": "Bohaterowie neutralni: Balans bohaterów HotA",
+	"neutral-heroes.wiki.hota-balance.description": "## Aktywne zasady kompatybilności\n\nTo hasło jest dostępne tylko przy włączonym submodzie zgodności z balansem bohaterów HotA.\n\n- [Melfis](wiki:hero/neutral-heroes:melfis): Łotrzyki zyskują 20% bazowego Ataku i Obrony za każde pełne dwa poziomy bohatera zamiast 5%, z zaokrągleniem premii w górę.\n- [Oshmar](wiki:hero/neutral-heroes:oshmar): Uleczenie leczy o 10% więcej za każde pełne (8 − N) poziomów bohatera, gdzie N to poziom leczonego stworzenia ograniczony do 1–7. Zastępuje to klasyczne 3% za każde N poziomów.\n\nPozostałe składniki specjalizacji i armie startowe nie zmieniają się. Inni Wędrowcy zachowują autorskie skalowanie."
+}

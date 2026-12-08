@@ -1,81 +1,81 @@
 {
-	"morgana" : {
-		"class" : "drifterF",
-		"female" : true,
-		"images" : {
-			"large" : "heroes/morgana/portraitLarge.png",
-			"small" : "heroes/morgana/portraitSmall.png",
-			"specialtyLarge" : "heroes/morgana/specialtyLarge.png",
-			"specialtySmall" : "heroes/morgana/specialtySmall.png"
+	"morgana": {
+		"class": "drifterF",
+		"female": true,
+		"images": {
+			"large": "heroes/morgana/portraitLarge.png",
+			"small": "heroes/morgana/portraitSmall.png",
+			"specialtyLarge": "heroes/morgana/specialtyLarge.png",
+			"specialtySmall": "heroes/morgana/specialtySmall.png"
 		},
-		"army" : [
+		"army": [
 			{
-				"creature" : "wogSorceress",
-				"min" : 2,
-				"max" : 4
+				"creature": "wogSorceress",
+				"min": 2,
+				"max": 4
 			},
 			{
-				"creature" : "santaGremlin",
-				"min" : 6,
-				"max" : 12
+				"creature": "santaGremlin",
+				"min": 6,
+				"max": 12
 			},
 			{
-				"creature" : "enchanter",
-				"min" : 1,
-				"max" : 3
+				"creature": "enchanter",
+				"min": 1,
+				"max": 3
 			}
 		],
-		"skills" : [
+		"skills": [
 			{
-				"skill" : "resistance",
-				"level" : "advanced"
+				"skill": "resistance",
+				"level": "advanced"
 			},
 			{
-				"skill" : "luck",
-				"level" : "basic"
+				"skill": "luck",
+				"level": "basic"
 			},
 			{
-				"skill" : "mysticism",
-				"level" : "basic"
+				"skill": "mysticism",
+				"level": "basic"
 			}
 		],
-		"specialty" : {
-			"bonuses" : {
-				"CHANGES_SPELL_COST_FOR_ALLY" : {
-					"type" : "CHANGES_SPELL_COST_FOR_ALLY",
-					"val" : 3,
-					"limiters" : [
+		"specialty": {
+			"bonuses": {
+				"CHANGES_SPELL_COST_FOR_ALLY": {
+					"type": "CHANGES_SPELL_COST_FOR_ALLY",
+					"val": 3,
+					"limiters": [
 						{
-							"type" : "CREATURE_TYPE_LIMITER",
-							"creature" : "wogSorceress",
-							"includeUpgrades" : false
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "wogSorceress",
+							"includeUpgrades": false
 						}
 					]
 				},
-				"CHANGES_SPELL_COST_FOR_ENEMY" : {
-					"type" : "CHANGES_SPELL_COST_FOR_ENEMY",
-					"val" : 5,
-					"limiters" : [
+				"CHANGES_SPELL_COST_FOR_ENEMY": {
+					"type": "CHANGES_SPELL_COST_FOR_ENEMY",
+					"val": 5,
+					"limiters": [
 						{
-							"type" : "CREATURE_TYPE_LIMITER",
-							"creature" : "wogSorceress",
-							"includeUpgrades" : false
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "wogSorceress",
+							"includeUpgrades": false
 						}
 					]
 				},
-				"MANA_REGENERATION" : {
-					"type" : "MANA_REGENERATION",
-					"val" : 5
+				"MANA_REGENERATION": {
+					"type": "MANA_REGENERATION",
+					"val": 5
 				}
 			}
 		},
-		"texts" : {
-			"name" : "Morgana",
-			"biography" : "Morgana is a sorceress of great power. It is said she was born within one of the world's strongest leylines, absorbing its powers and becoming in tune with it. She is said to be able to control the flow of magic in battle, easing the flow to her allies, and stemming the flow to her enemies.",
-			"specialty" : {
-				"name" : "Sorceress/Mana regeneration",
-				"description" : "{Sorceress}\r\n\r\nSorceress under Morgana's command reduce spell cost for ally by 3 and increase by 5 for enemy. Also Morgana can regenerate additional 5 mana points per day.",
-				"tooltip" : "Sorceress, Mana regeneration"
+		"texts": {
+			"name": "Morgana",
+			"biography": "Morgana is a sorceress of great power. It is said she was born within one of the world's strongest leylines, absorbing its powers and becoming in tune with it. She is said to be able to control the flow of magic in battle, easing the flow to her allies, and stemming the flow to her enemies.",
+			"specialty": {
+				"name": "Sorceresses/Mana regeneration",
+				"description": "{Arcane Sorceresses}\r\n\r\nArcane Sorceresses under Morgana’s command reduce her spell costs by 3 mana and increase the enemy hero’s spell costs by 5 mana. These modifiers do not stack across separate stacks of Sorceresses. Morgana also gains 5 points of daily mana regeneration.",
+				"tooltip": "Sorceresses, Mana regeneration"
 			}
 		}
 	}

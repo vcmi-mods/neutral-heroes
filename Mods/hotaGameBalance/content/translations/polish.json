@@ -1,0 +1,4 @@
+{
+	"hero.neutral-heroes.melfis.specialty.description": "{Łotrzyki}\r\n\r\nZwiększa szybkość łotrzyków o 1, a ich bazowy atak i obronę o 20% za każde pełne dwa poziomy bohatera (premie do statystyk zaokrąglane w górę). Wszystkie sprzymierzone stworzenia zadają gogom i magogom o 50% więcej obrażeń. Wytwarza 1 klejnot i 1 kryształ dziennie.",
+	"hero.neutral-heroes.oshmar.specialty.description": "{Trolle}\r\n\r\nTrolle zyskują 3 punkty maksymalnych obrażeń na 20 poziomów bohatera (z zaokrągleniem w górę). Uleczenie przywraca o 10% więcej zdrowia za każde pełne (8 – N) poziomów bohatera, gdzie N to poziom leczonego stworzenia (ograniczony do zakresu 1–7)."
+}

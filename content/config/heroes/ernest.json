@@ -1,92 +1,92 @@
 {
-	"ernest" : {
-		"army" : [
+	"ernest": {
+		"army": [
 			{
-				"creature" : "peasant",
-				"max" : 50,
-				"min" : 35
+				"creature": "peasant",
+				"max": 50,
+				"min": 35
 			},
 			{
-				"creature" : "pikeman",
-				"max" : 40,
-				"min" : 20
+				"creature": "pikeman",
+				"max": 40,
+				"min": 20
 			},
 			{
-				"creature" : "pikeman",
-				"max" : 30,
-				"min" : 15
+				"creature": "pikeman",
+				"max": 30,
+				"min": 15
 			}
 		],
-		"class" : "drifterM",
-		"images" : {
-			"large" : "heroes/ernest/portraitLarge.png",
-			"small" : "heroes/ernest/portraitSmall.png",
-			"specialtyLarge" : "heroes/ernest/specialtyLarge.png",
-			"specialtySmall" : "heroes/ernest/specialtySmall.png"
+		"class": "drifterM",
+		"images": {
+			"large": "heroes/ernest/portraitLarge.png",
+			"small": "heroes/ernest/portraitSmall.png",
+			"specialtyLarge": "heroes/ernest/specialtyLarge.png",
+			"specialtySmall": "heroes/ernest/specialtySmall.png"
 		},
-		"skills" : [
+		"skills": [
 			{
-				"level" : "advanced",
-				"skill" : "firstAid"
+				"level": "advanced",
+				"skill": "firstAid"
 			},
 			{
-				"level" : "basic",
-				"skill" : "logistics"
+				"level": "basic",
+				"skill": "logistics"
 			},
 			{
-				"level" : "advanced",
-				"skill" : "estates"
+				"level": "advanced",
+				"skill": "estates"
 			}
 		],
-		"specialty" : {
-			"bonuses" : {
-				"speed" : {
-					"type" : "STACKS_SPEED",
-					"val" : 2,
-					"limiters" : [
+		"specialty": {
+			"bonuses": {
+				"speed": {
+					"type": "STACKS_SPEED",
+					"val": 2,
+					"limiters": [
 						{
-							"type" : "CREATURE_TYPE_LIMITER",
-							"creature" : "peasant",
-							"includeUpgrades" : false
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "peasant",
+							"includeUpgrades": false
 						}
 					],
-					"updater" : {
-						"type" : "GROWS_WITH_LEVEL",
-						"valPer20" : 4,
-						"stepSize" : 1
+					"updater": {
+						"type": "GROWS_WITH_LEVEL",
+						"valPer20": 4,
+						"stepSize": 1
 					}
 				},
-				"damage" : {
-					"limiters" : [
+				"damage": {
+					"limiters": [
 						{
-							"type" : "CREATURE_TYPE_LIMITER",
-							"creature" : "peasant",
-							"includeUpgrades" : false
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "peasant",
+							"includeUpgrades": false
 						}
 					],
-					"updater" : {
-						"type" : "GROWS_WITH_LEVEL",
-						"valPer20" : 4,
-						"stepSize" : 1
+					"updater": {
+						"type": "GROWS_WITH_LEVEL",
+						"valPer20": 4,
+						"stepSize": 1
 					},
-					"type" : "CREATURE_DAMAGE",
-					"val" : 2,
-					"subtype" : "creatureDamageBoth"
+					"type": "CREATURE_DAMAGE",
+					"val": 2,
+					"subtype": "creatureDamageBoth"
 				},
-				"gold" : {
-					"subtype" : "gold",
-					"type" : "GENERATE_RESOURCE",
-					"val" : 350
+				"gold": {
+					"subtype": "gold",
+					"type": "GENERATE_RESOURCE",
+					"val": 350
 				}
 			}
 		},
-		"texts" : {
-			"biography" : "Ernest has long been a well respected member of the community. When troubles and war arise, Ernest is usually the first to step up and organize the peasantry to defend their homes, organizing them into a force that would make any general proud.",
-			"name" : "Ernest",
-			"specialty" : {
-				"description" : "{Peasants}\r\n\r\nIncreases speed and damage of Peasants by 1 for every 5 levels. Beside increase kingdom's income by 350.",
-				"name" : "Peasants/Gold",
-				"tooltip" : "Bonus: Peasants, gold"
+		"texts": {
+			"biography": "Ernest has long been a well respected member of the community. When troubles and war arise, Ernest is usually the first to step up and organize the peasantry to defend their homes, organizing them into a force that would make any general proud.",
+			"name": "Ernest",
+			"specialty": {
+				"description": "{Peasants}\r\n\r\nPeasants gain +1 Speed and +1 minimum and maximum Damage for every 5 hero levels, rounded up (+1 at level 1, +2 at level 6). Ernest generates 350 gold daily in addition to his Estates skill.",
+				"name": "Peasants/Gold",
+				"tooltip": "Bonus: Peasants, gold"
 			}
 		}
 	}

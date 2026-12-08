@@ -1,89 +1,89 @@
 {
-	"sherkan" : {
-		"class" : "drifterM",
-		"images" : {
-			"large" : "heroes/sherkan/portraitLarge.png",
-			"small" : "heroes/sherkan/portraitSmall.png",
-			"specialtyLarge" : "heroes/sherkan/specialtyLarge.png",
-			"specialtySmall" : "heroes/sherkan/specialtySmall.png"
+	"sherkan": {
+		"class": "drifterM",
+		"images": {
+			"large": "heroes/sherkan/portraitLarge.png",
+			"small": "heroes/sherkan/portraitSmall.png",
+			"specialtyLarge": "heroes/sherkan/specialtyLarge.png",
+			"specialtySmall": "heroes/sherkan/specialtySmall.png"
 		},
-		"army" : [
+		"army": [
 			{
-				"creature" : "gorynych",
-				"min" : 1,
-				"max" : 2
+				"creature": "gorynych",
+				"min": 1,
+				"max": 2
 			},
 			{
-				"creature" : "fireDragonFly",
-				"min" : 4,
-				"max" : 6
+				"creature": "fireDragonFly",
+				"min": 4,
+				"max": 6
 			}
 		],
-		"skills" : [
+		"skills": [
 			{
-				"skill" : "earthMagic",
-				"level" : "basic"
+				"skill": "earthMagic",
+				"level": "basic"
 			},
 			{
-				"skill" : "scholar",
-				"level" : "basic"
+				"skill": "scholar",
+				"level": "basic"
 			},
 			{
-				"skill" : "scouting",
-				"level" : "basic"
+				"skill": "scouting",
+				"level": "basic"
 			}
 		],
-		"specialty" : {
-			"bonuses" : {
-				"acidBreath" : {
-					"type" : "SPELL_AFTER_ATTACK",
-					"subtype" : "acidBreathDamage",
-					"val" : 30,
-					"limiters" : [
+		"specialty": {
+			"bonuses": {
+				"acidBreath": {
+					"type": "SPELL_AFTER_ATTACK",
+					"subtype": "acidBreathDamage",
+					"val": 30,
+					"limiters": [
 						{
-							"type" : "CREATURE_TYPE_LIMITER",
-							"creature" : "gorynych",
-							"includeUpgrades" : false
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "gorynych",
+							"includeUpgrades": false
 						}
 					]
 				},
-				"acidBreathDamage" : {
-					"type" : "SPECIFIC_SPELL_POWER",
-					"subtype" : "acidBreathDamage",
-					"val" : 10,
-					"limiters" : [
+				"acidBreathDamage": {
+					"type": "SPECIFIC_SPELL_POWER",
+					"subtype": "acidBreathDamage",
+					"val": 10,
+					"limiters": [
 						{
-							"type" : "CREATURE_TYPE_LIMITER",
-							"creature" : "gorynych",
-							"includeUpgrades" : false
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "gorynych",
+							"includeUpgrades": false
 						}
 					]
 				},
-				"reduceDefence" : {
-					"type" : "SPELL_AFTER_ATTACK",
-					"subtype" : "acidBreath",
-					"val" : 100,
-					"limiters" : [
+				"reduceDefence": {
+					"type": "SPELL_AFTER_ATTACK",
+					"subtype": "acidBreath",
+					"val": 100,
+					"limiters": [
 						{
-							"type" : "CREATURE_TYPE_LIMITER",
-							"creature" : "gorynych",
-							"includeUpgrades" : false
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "gorynych",
+							"includeUpgrades": false
 						}
 					]
 				},
-				"darkness" : {
-					"type" : "DARKNESS",
-					"val" : 4
+				"darkness": {
+					"type": "DARKNESS",
+					"val": 4
 				}
 			}
 		},
-		"texts" : {
-			"name" : "Sherkan",
-			"biography" : "Known by most as the 'Living Darkness', Sherkan is one of the most feared Gorynyches to ever walk the lands. Wherever Sherkan is, Darkness is known to follow.",
-			"specialty" : {
-				"name" : "Gorynyches/Darkness",
-				"description" : "{Gorynyches}\r\n\r\nAll Gorynyches under Sherkan command have 30% chance for Acid Breath with 10 HP damage per creature after attack. Also Sherkan has mobile Veil of Darkness.",
-				"tooltip" : "Gorynyches, Darkness"
+		"texts": {
+			"name": "Sherkan",
+			"biography": "Known by most as the 'Living Darkness', Sherkan is one of the most feared Gorynyches to ever walk the lands. Wherever Sherkan is, Darkness is known to follow.",
+			"specialty": {
+				"name": "Gorynyches/Darkness",
+				"description": "{Gorynyches}\r\n\r\nAfter an attack, Gorynyches under Sherkan’s command reduce the primary surviving target’s Defence by 3 for the rest of the battle (cumulative) and have a 30% chance to deal 10 additional damage per surviving Gorynych before damage reductions. Sherkan also hides explored enemy territory within a radius of 4 tiles each day.",
+				"tooltip": "Gorynyches, Darkness"
 			}
 		}
 	}

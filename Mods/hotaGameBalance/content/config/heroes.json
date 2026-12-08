@@ -1,0 +1,43 @@
+{
+	"neutral-heroes:melfis": {
+		"specialty": {
+			"stepSize": 20
+		},
+		"texts": {
+			"specialty": {
+				"description": "{Rogues}\r\n\r\nIncreases Rogue Speed by 1 and their base Attack and Defense by 20% for every two completed hero levels (stat bonuses rounded up). All allied creatures deal 50% more damage to Gogs and Magogs. Generates 1 gem and 1 crystal daily."
+			}
+		}
+	},
+	"neutral-heroes:oshmar": {
+		"specialty#override": {
+			"bonuses": {
+				"CREATURE_DAMAGE": {
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "troll",
+							"includeUpgrades": false
+						}
+					],
+					"updater": {
+						"type": "GROWS_WITH_LEVEL",
+						"valPer20": 3,
+						"stepSize": 1
+					},
+					"subtype": "creatureDamageMax",
+					"type": "CREATURE_DAMAGE"
+				},
+				"cureSpecialty": {
+					"type": "SPECIALTY_CURE",
+					"val": 10
+				}
+			}
+		},
+		"texts": {
+			"specialty": {
+				"description": "{Trolls}\r\n\r\nTrolls gain 3 maximum Damage per 20 hero levels (rounded up). Cure restores 10% more Health for each completed group of (8 – N) hero levels, where N is the target creature level (clamped to 1–7)."
+			}
+		}
+	}
+}

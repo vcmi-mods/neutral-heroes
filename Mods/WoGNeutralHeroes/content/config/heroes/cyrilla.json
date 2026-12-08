@@ -1,82 +1,86 @@
 {
-	"cyrilla" : {
-		"class" : "drifterF",
-		"female" : true,
-		"images" : {
-			"large" : "heroes/cyrilla/portraitLarge.png",
-			"small" : "heroes/cyrilla/portraitSmall.png",
-			"specialtyLarge" : "heroes/cyrilla/specialtyLarge.png",
-			"specialtySmall" : "heroes/cyrilla/specialtySmall.png"
+	"cyrilla": {
+		"class": "drifterF",
+		"female": true,
+		"images": {
+			"large": "heroes/cyrilla/portraitLarge.png",
+			"small": "heroes/cyrilla/portraitSmall.png",
+			"specialtyLarge": "heroes/cyrilla/specialtyLarge.png",
+			"specialtySmall": "heroes/cyrilla/specialtySmall.png"
 		},
-		"army" : [
+		"army": [
 			{
-				"creature" : "sylvanCentaur",
-				"min" : 3,
-				"max" : 6
+				"creature": "sylvanCentaur",
+				"min": 3,
+				"max": 6
 			},
 			{
-				"creature" : "centaur",
-				"min" : 5,
-				"max" : 10
+				"creature": "centaur",
+				"min": 5,
+				"max": 10
 			},
 			{
-				"creature" : "woodElf",
-				"min" : 4,
-				"max" : 8
+				"creature": "woodElf",
+				"min": 4,
+				"max": 8
 			}
 		],
-		"skills" : [
+		"skills": [
 			{
-				"skill" : "archery",
-				"level" : "basic"
+				"skill": "archery",
+				"level": "basic"
 			},
 			{
-				"skill" : "scholar",
-				"level" : "basic"
+				"skill": "scholar",
+				"level": "basic"
 			},
 			{
-				"skill" : "eagleEye",
-				"level" : "advanced"
+				"skill": "eagleEye",
+				"level": "advanced"
 			}
 		],
-		"specialty" : {
-			"bonuses" : {
-				"BLOCKS_RETALIATION" : {
-					"type" : "BLOCKS_RETALIATION",
-					"limiters" : [
+		"specialty": {
+			"bonuses": {
+				"BLOCKS_RETALIATION": {
+					"type": "BLOCKS_RETALIATION",
+					"limiters": [
 						{
-							"type" : "CREATURE_TYPE_LIMITER",
-							"creature" : "sylvanCentaur",
-							"includeUpgrades" : false
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "sylvanCentaur",
+							"includeUpgrades": false
 						}
 					]
 				},
-				"MANA_CHANNELING" : {
-					"type" : "MANA_CHANNELING",
-					"val" : 20,
-					"limiters" : [
+				"MANA_CHANNELING": {
+					"type": "MANA_CHANNELING",
+					"val": 20,
+					"limiters": [
 						{
-							"type" : "CREATURE_TYPE_LIMITER",
-							"creature" : "sylvanCentaur",
-							"includeUpgrades" : false
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "sylvanCentaur",
+							"includeUpgrades": false
 						}
 					]
 				},
-				"lightningBolt" : {
-					"type" : "SPECIAL_FIXED_VALUE_ENCHANT",
-					"subtype" : "lightningBolt",
-					"addInfo" : 3
+				"lightningBolt": {
+					"type": "SPELL",
+					"subtype": "lightningBolt",
+					"val": 3,
+					"valueType": "AT_LEAST"
 				}
 			}
 		},
-		"texts" : {
-			"name" : "Cyrilla",
-			"biography" : "Priestess of the Sylvan Centaurs, Cyrilla is said to be able to draw from the magical strength of her enemies to strenghten her own troops, using her enemies magical prowess against them.",
-			"specialty" : {
-				"name" : "Sylvan Centaurs/Lightning Bolt",
-				"description" : "{Sylvan Centaurs}\r\n\r\nAll Sylvan Centaurs gain Block Retaliation ability and can channel 20% of enemy mana. Besides Cyrilla can cast Lightning Bolt always at expert effect.",
-				"tooltip" : "Sylvan Centaurs, Lightning Bolt"
+		"texts": {
+			"name": "Cyrilla",
+			"biography": "Priestess of the Sylvan Centaurs, Cyrilla is said to be able to draw from the magical strength of her enemies to strenghten her own troops, using her enemies magical prowess against them.",
+			"specialty": {
+				"name": "Sylvan Centaurs/Lightning Bolt",
+				"description": "{Sylvan Centaurs}\r\n\r\nSylvan Centaurs prevent retaliation in melee and channel 20% of the mana spent by the enemy hero on spells while at least one allied stack survives. Mana channeling from multiple stacks does not add up; the strongest effect applies. Cyrilla starts with Lightning Bolt and casts it at expert mastery.",
+				"tooltip": "Sylvan Centaurs, Lightning Bolt"
 			}
-		}
+		},
+		"spellbook": [
+			"lightningBolt"
+		]
 	}
 }
