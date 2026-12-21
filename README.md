@@ -1,2 +1,21 @@
-# neutralHeroes
- The Drifter is might affinity neutral hero class. The purpose of making the new neutral class is to introduce new heroes who have specialties in neutral creatures. Drifters can be hired only in Taverns (in town and on adventure map) and freed from Prisons. On random maps they’re pretty useless, on custom maps can bring some interesting variety in gameplay. But to make them more useful all Drifters have two specialties: not only in creatures but also in resources, spells and other features. Version 1.0 contains three submods (can be enabled/disabled separately):  - H3 Neutral Heroes: introduce eight new Drifters with specialties in standard H3 neutral creatures; - WoG Neutral Heroes: introduce eleven new Drifters with specialties in standard WoG neutral creatures (except Dracoliches); - HotA Neutral Heroes: introduce two new Drifters with specialties in standard HotA neutral creatures; This Mod is universal and can be easily be expanded to provide new Drifters for any mod containing new Neutral Creatures. Any other mod can be configured and linked with Neutral Heroes mod if mod’s author wants to make some his own drifters.  For more information, read attached neutralHeroes.pdf  Note, that to use the additional WoG and HotA heroes, you will need corresponding WoG and HotA mods for VCMI. The game will not launch without them. The same for Neural Rat mod.
+# Neutral Heroes 1.32
+
+Neutral Heroes adds Drifters with specialties in neutral creatures, spells and resources. Recruit them in taverns or rescue them from prisons. They are normally unavailable as starting heroes.
+
+Requires VCMI 1.8 or later.
+
+## Heroes and optional modules
+
+The base mod adds eight heroes across two Drifter classes. When commanders are enabled, Drifters use the Scout. Enable both hero expansions for a total of 23 heroes.
+
+| Module | What it adds | Required modules |
+| --- | --- | --- |
+| WoG Neutral Heroes | 11 heroes | WoG Creatures and Messengers and Emissaries |
+| HotA Neutral Heroes | 4 heroes | HotA Cove, Neutral Creatures and Interference |
+| HotA Hero Balance | HotA specialty scaling for Melfis and Oshmar | `hota.gameBalance.heroes` |
+
+## In-game documentation
+
+Open the Wiki to see each active hero’s biography, specialty, skills and starting army. The Scout has its own encyclopedia entry. The base mod and optional modules contribute six glossary entries in English and Polish. Only entries from enabled modules appear.
+
+With Stack Experience enabled, reversible conversions follow the usual rules for retaining experience on upgrade. Commanders follow their own progression rules.
